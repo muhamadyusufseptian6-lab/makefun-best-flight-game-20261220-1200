@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TANKER SEVEN — scoop the lake, drown the fire line</title>
+<style>
+  html, body {
+    margin: 0; height: 100%; background: #101c28; overflow: hidden;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  #wrap {
+    height: 100%; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 8px;
+  }
+  canvas {
+    width: min(100vw, calc(100vh * 16 / 9 - 40px));
+    aspect-ratio: 16 / 9; display: block;
+    border-radius: 10px; box-shadow: 0 18px 60px rgba(0,0,0,0.55);
+    cursor: crosshair; background: #2b4a73;
+  }
+  #bar {
+    color: #9fc3d9; font-size: 14px; font-weight: 600; letter-spacing: 0.02em;
+    text-align: center; padding: 0 12px;
+  }
+  #bar b { color: #eaf6ff; }
+  #bar .amber { color: #ffb340; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="bar">
+    <b>TANKER SEVEN</b> · WASD / arrows / mouse fly · SHIFT+CTRL throttle ·
+    <span class="amber">skim Mirror Lake to scoop, SPACE over the ring to drop</span> ·
+    land slow on Strip 09 for fuel and patches
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
