@@ -1,8 +1,8 @@
 # TANKER SEVEN — scoop the lake, drown the fire line, keep Pinehollow standing
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best--flight--game--20261220--1200-orange)](https://make.fun/bounty/best-flight-game-20261220-1200)
-[![repository](https://img.shields.io/badge/github-makefun--best--flight--game--20261220--1200-blue)](https://github.com/muhamadyusufseptian6-lab/makefun-best-flight-game-20261220-1200)
-[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![make.fun · best-flight-game-20261220-1200](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261220-1200/muhamadyusufseptian6-lab/makefun-best-flight-game-20261220-1200/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261220-1200/muhamadyusufseptian6-lab/makefun-best-flight-game-20261220-1200/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
 
 A complete flight game in the browser, offline, keyboard and mouse. You fly
 **Seven**, a twin-prop water bomber, over Cinder Creek Valley while a fire line
