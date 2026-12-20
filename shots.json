@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover-drop.jpg", "query": "?shot=cover&seed=1" },
+  { "name": "2-scoop-lake.jpg", "query": "?shot=scoop&seed=1" },
+  { "name": "3-strip-final.jpg", "query": "?shot=strip&seed=1" },
+  { "name": "4-title-sorties.jpg", "query": "?shot=title&seed=1" }
+]
